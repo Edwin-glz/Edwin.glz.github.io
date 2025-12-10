@@ -1,0 +1,17 @@
+p1{
+      font-size:50px;
+      padding-left:10px;
+      color: #060830;
+}
+p2{
+      padding-left: 0px;
+      font-size:50px;
+}
+body{
+      background-color: gray;
+}
+header{
+      background-color: #060830;
+      color: white;
+      border: solid;
+}

@@ -1,0 +1,48 @@
+img{
+	width: 200px;<!--Hola-->
+	height: 200px;
+	padding-left: 350px;
+}
+p{
+	padding-left:150px;
+}
+a{
+	text-decoration: none;
+}
+#R{
+	color:red;
+	padding-left: 400px;
+}
+
+header{
+	background-color:darkred;
+	border: Salid;
+}
+nav{
+	width: 100px;
+	height: 50px;
+	background-color: darkred;
+	border: : solid;
+}
+section{
+	width: 100px;
+	height: 50px;
+	background-color: darkred;
+	border: : solid;
+}
+footer{
+	width: 100px;
+	height: 50px;
+	background-color: darkred;
+	border: : solid;
+}
+aside{
+	width: 100px;
+	height: 50px;
+	background-color: darkred;
+	border: : solid;
+}
+p3{
+	padding-left:150px;
+}
+

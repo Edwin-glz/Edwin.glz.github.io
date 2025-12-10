@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agencia de Carros</title>
+    <link rel="stylesheet" href="ppf.css">
+</head>
+<body>
+<!-- Sección de Atención al Cliente -->
+<section id="atencion-cliente" class="atencion">
+    <h2> 📞 Atención al Cliente</h2>
+    <p> ¿Tienes dudas o quejas? Nuestro equipo está listo para ayudarte.</p>
+
+    <!-- Información de contacto -->
+    <div class="contacto-info">
+        <p><strong> Teléfono:</strong>  33 1234 5678 NISSAN</p>
+        <p><strong> Email:</strong> contacta@nissan.mx</p>
+        <p><strong> Horario:</strong> Lunes a Viernes de 9:00 a 18:00 hrs</p>
+    </div>
+
+    <!-- Formulario de contacto -->
+    <form id="form-contacto" onsubmit="enviarMensaje(event)">
+        <label for="nombre"> Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="correo"> Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="mensaje"> Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br><br>
+
+        <button type="submit"> Enviar mensaje</button>
+    </form>
+
+    <!-- Mensaje de confirmación -->
+    <div id="confirmacion" style="display:none;">
+        <h3> ✅ ¡Gracias por contactarnos!</h3>
+        <p> Tu mensaje ha sido enviado. Un asesor de Nissan se comunicará contigo pronto.</p>
+    </div>
+</section>
+
+
+    <script src="scriptt.js"></script>
+</body>
+</html>

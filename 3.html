@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agencia de Carros</title>
+    <link rel="stylesheet" href="3.css">
+</head>
+<body>
+    <header>
+        <h1 class = "nissan">NISSAN</h1>
+        <p class = "esto"></p>
+    </header>
+    
+    <div class="container">
+        <div class="car-card">
+            <img src="Carro1.png" alt="Carro deportivo">
+            <div class="car-info">
+                <h3>Nissan Altima</h3>
+                <p>Motor: 2.5L 4 clindros</p>
+                <p>Potencia: 188 HP</p>
+                <p>Precio: $620,000 MXN</p>
+                <button onclick="agregarCarrito('Ford Mustang', 620000)">Comprar</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="Carro5.png" alt="Carro de lujo">
+            <div class="car-info">
+                <h3>Nissan GT-R</h3>
+                <p>Motor: V6 3.8L Twin-Turbo</p>
+                <p>Potencia: 565 HP</p>
+                <p>Precio: $2,800,000 MXN</p>
+                <button onclick="agregarCarrito('BMW Serie 5', 2800000)">Comprar</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="Carro4.png" alt="SUV">
+            <div class="car-info">
+                <h3>Nissan X-Trail</h3>
+                <p>Motor: 2.5L 4 clindros</p>
+                <p>Potencia: 181 HP</p>
+                <p>Precio: $720,000 MXN</p>
+                <button onclick="agregarCarrito('Toyota RAV4', 720000)">Comprar</button>
+            </div>
+        </div>
+    </div>
+
+    <section id="carrito">
+        <h2>🛒 Carrito de Compras</h2>
+        <ul id="lista-carrito"></ul>
+        <p id="total">Total: $0 MXN</p>
+        <button id="btn-pagar" onclick="mostrarFormularioPago()">Pagar</button>
+    </section>
+
+    <section id="pago" style="display:none;">
+        <h2>💳 Pago con Tarjeta</h2>
+        <form onsubmit="procesarPago(event)">
+            <label>Número de tarjeta:</label><br>
+            <input type="text" id="tarjeta" required><br><br>
+
+            <label>Nombre del comprador:</label><br>
+            <input type="text" id="nombre" required><br><br>
+
+            <label>Fecha de expiración:</label><br>
+            <input type="text" id="expiracion" placeholder="MM/AA" required><br><br>
+
+            <label>CVV:</label><br>
+            <input type="password" id="cvv" required><br><br>
+
+            <button type="submit">Confirmar Pago</button>
+        </form>
+    </section>
+
+    <section id="mensaje-final" style="display:none;">
+        <h2>✅ Compra realizada con exito</h2>
+        <p>Puedes pasar a recoger tu vehículo en la sucursal Teocaltiche Jalisco, Fraccionamiento Las Palmas, Av. Nogales, #13.</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Esto es Nissan <br> No es la Página Oficial de Nissan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

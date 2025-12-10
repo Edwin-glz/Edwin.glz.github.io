@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>NISSAN</title>
+	<link rel="stylesheet" type="text/css" href="Hoja.css">
+</head>
+<body>
+	<header class="uno">
+		<p class="nissan">N I S S A N</p>
+		<p class="nissan1">Esto es Nissan Kicks Play e-POWER</p>
+		<button><img src="Car5.png" alt="Auto 1"></button>
+	</header>
+
+	<header class="info-xtrail">
+		<h2>Esto es Nissan Kicks Play e-POWER</h2>
+		<h3>Electrizante con tu vida</h3>
+		<ul>
+			<li><strong>134 HP</strong> – Potencia</li>
+			<li><strong>207 lb-pie</strong> – Torque</li>
+		</ul>
+		<p>Electrifica tu vida con un enganche desde el 10% y un bono de hasta $100,000.00 M.N.</p>
+		<p><strong>PRECIO ESPECIAL DESDE:</strong></p>
+		<h3>$513,900</h3>
+		<button class = "button1">COMPRAR<button>
+
+
+			<!-- Carrito -->
+<div id="carrito">
+    <h2>Carrito de compras</h2>
+    <ul id="lista-carrito"></ul>
+    <p id="total">Total: $0 MXN</p>
+    <button onclick="mostrarFormularioPago()">Pagar</button>
+</div>
+
+<!-- Formulario de pago -->
+<div id="pago" style="display:none;">
+    <h2>Formulario de pago</h2>
+    <form onsubmit="procesarPago(event)">
+        <input type="text" id="nombre" placeholder="Nombre en la tarjeta" required><br>
+        <input type="text" id="tarjeta" placeholder="Número de tarjeta (16 dígitos)" required><br>
+        <input type="text" id="expiracion" placeholder="MM/AA" required><br>
+        <input type="text" id="cvv" placeholder="CVV (3 dígitos)" required><br>
+        <button type="submit">Confirmar pago</button>
+    </form>
+</div>
+
+<!-- Mensaje final -->
+<div id="mensaje-final" style="display:none;">
+    <h2>🎉 ¡Gracias por tu compra!</h2>
+    <p>Tu Nissan Kicks Play e-POWER 2025 está reservado. Un asesor se pondrá en contacto contigo.</p>
+</div>
+
+<!-- Enlace al script -->
+<script src="script5.js"></script>
+	</header>
+</body>
+</html>
+	</header>
+</body>
+</html>

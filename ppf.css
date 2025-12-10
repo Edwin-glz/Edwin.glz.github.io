@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f9;
+    color: #333;
+    padding-left: 450px;
+}
+header {
+    background: linear-gradient(90deg, #111, #444);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+header .nissan {
+    font-size: 2.5em;
+    letter-spacing: 3px;
+    margin: 0;
+}
+header .esto {
+    font-size: 1.2em;
+    color: #ddd;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+}
+.car-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    overflow: hidden;
+    width: 280px;
+    transition: transform 0.3s ease;
+}
+.car-card:hover {
+    transform: translateY(-8px);
+}
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.car-info {
+    padding: 15px;
+    text-align: center;
+}
+.car-info h3 {
+    margin: 10px 0;
+    color: #222;
+}
+.car-info p {
+    margin: 5px 0;
+    font-size: 0.95em;
+    color: #555;
+}
+button {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: #b71c1c;
+}
+#carrito {
+    background: #fff;
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+#carrito h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+#lista-carrito {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-carrito li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+#pago {
+    background: #fff;
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+#pago h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+#pago form {
+    display: flex;
+    flex-direction: column;
+}
+#pago input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 1em;
+}
+#mensaje-final {
+    background: #d4edda;
+    color: #155724;
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 1px solid #c3e6cb;
+    text-align: center;
+}
+footer {
+    background: #111;
+    color: #eee;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}

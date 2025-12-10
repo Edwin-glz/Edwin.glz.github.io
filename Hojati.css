@@ -1,0 +1,33 @@
+p{
+      font-size:20px;
+      padding-left:100px;
+}
+p1{
+      padding-left: 20px;
+      font-size: 30px;
+}
+p2{
+      padding-left:20px;
+      font-size: 30px;
+}
+p3{
+      padding-left:20px;
+      font-size: 30px;
+}
+p4{
+      padding-left:20px;
+      font-size: 30px;
+}
+header{
+      background-color: white;
+      color: white;
+      border: solid;
+}
+body{
+      background-color: gray;
+}
+img{
+      width: 200px;
+      eight: 10px;
+      padding-left: 100px;
+}
